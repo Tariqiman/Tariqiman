@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Tariq, a Design engineer living in Italy.
+I'm Tariq, a design engineer living in Italy.
 
 I design and build websites, applications, and anything else I can imagine.
 
@@ -8,8 +8,8 @@ My main tech stack is react, typescript, tailwaind, and framer motion. My favori
 
 I'm developing my first project as I type this.
 
+
 **Fun Facts:**
-- I have two certs
 - Dragonballz is my goat
 - Hobbies: Gym, Photography, and building things
 <!--
